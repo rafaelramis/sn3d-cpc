@@ -1,0 +1,23 @@
+# =========================
+# Build artifacts
+# =========================
+bin/
+lib/
+results/
+src/*/obj/
+
+# Automatically generated C files
+*.c
+
+# Compiled objects and libraries
+*.o
+*.a
+
+# Temporary / backup files
+*~
+*.swp
+*.tmp
+
+# OS-generated files
+.DS_Store
+Thumbs.db
