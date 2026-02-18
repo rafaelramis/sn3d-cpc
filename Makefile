@@ -10,4 +10,4 @@ test:
 	@cd results && ../bin/R26_example
 
 clean:
-	rm -rf src/*/obj lib results bin
+	rm -rf src/*/obj src/*/*.c lib results bin
